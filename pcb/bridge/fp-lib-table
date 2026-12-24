@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "mddvd")(type "KiCad")(uri "${KIPRJMOD}/../lib/mddvd.pretty")(options "")(descr "MegaDriveDVD parts"))
+)

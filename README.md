@@ -6,4 +6,4 @@ Now you can watch all your favorite movies and TV shows in beautiful 16-bit colo
 
 This project was primarily an experiment in using the Sega Genesis expansion port, analogous to the Sega CD.
 
-Firmware code is WIP.
+Firmware is WIP.

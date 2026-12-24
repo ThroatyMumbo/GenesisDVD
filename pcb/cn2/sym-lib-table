@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "mddvd")(type "KiCad")(uri "${KIPRJMOD}/../lib/mddvd.kicad_sym")(options "")(descr "MegaDriveDVD parts"))
+)
